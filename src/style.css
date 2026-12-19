@@ -3925,3 +3925,11 @@ body{background:#fff;color:#3A0023}
 .site-header{background:rgba(255,255,255,.97);border-bottom-color:rgba(58,0,35,.12)}
 .button-dark{background:#3A0023;border-color:#3A0023;color:#fff}
 .button-dark:hover{background:#520d36;border-color:#520d36}
+
+
+/* Brand logo placements: consistent clear space and responsive sizing */
+.az-footer-bottom{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:24px!important}
+.az-footer-brand{display:inline-flex;align-items:center;min-width:0}
+.az-footer-brand img{display:block;width:clamp(145px,17vw,205px);height:auto;max-height:58px;object-fit:contain;filter:brightness(0) invert(1)}
+.az-admin-sidebar>img{filter:brightness(0) invert(1)}
+@media(max-width:600px){.az-footer-bottom{flex-direction:column!important;align-items:flex-start!important;gap:14px!important}.az-footer-brand img{width:155px;max-height:46px}}
